@@ -15,11 +15,12 @@ product = "TTIT Journal"
 org = "com.yourname.ttit"
 
 [tool.flet.icons]
-#Путь к директории с иконками
+# Иконка приложения
 android = "assets/icon_android.png"
+# Иконки для замены загрузочной иконки flet
+splash_android = "assets/splash_android.png"       # ваш файл для светлой темы
+splash_android_dark = "assets/splash_android_dark.png" # ваш файл для тёмной темы (если нужно)
 
 [tool.flet.splash]
-color = "#ffffff"           # измените на цвет фона вашего приложения
-dark_color = "#222222"      # цвет фона для тёмной темы
 hide_animation = true       # скрыть анимацию загрузки Flet по умолчанию
 
